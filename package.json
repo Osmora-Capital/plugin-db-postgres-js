@@ -1,0 +1,27 @@
+{
+	"name": "@osmoramails/plugin-db-postgres-js",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./driver": "./src/driver.ts"
+	},
+	"osmoramails": {
+		"id": "db-postgres-js",
+		"name": "PostgreSQL (postgres.js)",
+		"description": "PostgreSQL through the postgres.js driver.",
+		"kind": "database",
+		"driver": "postgres-js",
+		"legacy": true,
+		"requires": [],
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"repository": "Osmora-Capital/plugin-db-postgres-js"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*",
+		"postgres": "^3.4.9"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
